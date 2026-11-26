@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | S.Surajkanth| **Reg. No.:** | 26014162|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 26-11-2026 | **Batch / Section:** | Saturday-1:15p.m. to 2:45p.m. |
 
 ---
 
